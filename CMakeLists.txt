@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 project(kate-middle-drag-carets
-    VERSION 0.0.0
+    VERSION 0.1.0
     DESCRIPTION "Kate plugin: drag with the middle mouse button to put a caret on every line"
     HOMEPAGE_URL "https://github.com/michalcampr/kate-middle-drag-carets"
     LANGUAGES CXX)
