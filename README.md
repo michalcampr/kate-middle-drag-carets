@@ -1,5 +1,10 @@
 # Middle-Drag Carets (Kate)
 
+> **Moved to [kate-plugin-pack](https://github.com/michalcampr/kate-plugin-pack).** This plugin is
+> now developed and released there, together with the other Kate plugins. Its package replaces
+> this one: install it from the pack's Releases and apt removes the old package. This repository
+> is archived.
+
 A [Kate](https://kate-editor.org) plugin: drag with the **middle mouse button** (pressed wheel)
 to put a caret on every line between the press and the mouse, like column selection in
 JetBrains IDEs.
